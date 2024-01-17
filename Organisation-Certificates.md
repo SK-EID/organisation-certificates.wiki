@@ -2,9 +2,11 @@ Welcome to the SK ID Solutions Organisation Certificates home!
 
 Here we have listed all needed manuals and software, you need to use certificates.
 
+[Authorization template.docx](https://github.com/SK-EID/organisation-certificates/files/13960907/Authorization.template.docx)
+
 [Revocation application.docx](https://github.com/SK-EID/organisation-certificates/files/13960902/Revocation.application.docx)
 
-[Authorization template.docx](https://github.com/SK-EID/organisation-certificates/files/13960907/Authorization.template.docx)
+
 
 ***********************
 
