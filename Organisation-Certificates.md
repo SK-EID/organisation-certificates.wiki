@@ -30,7 +30,7 @@ SafeNet Authentication Client - [SafeNetAuthenticationClient-x64-10.8 R6.msi.zip
 SafeNet Authentication Client for Mac and Linux can be found here: https://installer.id.ee/media/etoken/
 
 *********************
-### **For other cases you might need**
+### **For other cases, you might need**
 
 [Revocation application.docx](https://github.com/SK-EID/organisation-certificates/files/13960902/Revocation.application.docx)
 
