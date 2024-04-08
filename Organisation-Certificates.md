@@ -39,5 +39,6 @@ SafeNet Authentication Client for Mac and Linux can be found here: https://insta
 [Cryptostick initsialization 2.0.pdf](https://github.com/SK-EID/organisation-certificates/files/13960853/SK.TOKEN.-.Cryptostick.initsialization.2.0.pdf) **(!)** _This will delete everything on cryptostick!_
 
 ******************
-
+### **For signing in Adobe**
+[Signing with Adobe Acrobat.pdf](https://github.com/SK-EID/organisation-certificates/files/14902966/Signing.with.Adobe.Acrobat.pdf)
 
