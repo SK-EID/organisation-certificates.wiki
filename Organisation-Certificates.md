@@ -27,9 +27,7 @@ SafeNet Authentication Client for Mac and Linux can be found here: https://insta
 
 SK Token - [SK-Token-Lite-1.1.0.0.exe.zip](https://github.com/SK-EID/organisation-certificates/files/13961467/SK-Token-Lite-1.1.0.0.exe.zip)
 
-SafeNet Authentication Client - [SafeNetAuthenticationClient-x64-10.8 R6.msi.zip](https://github.com/SK-EID/organisation-certificates/files/13961483/SafeNetAuthenticationClient-x64-10.8.R6.msi.zip)
-
-SafeNet Authentication Client for Mac and Linux can be found here: https://installer.id.ee/media/etoken/
+SafeNet Authentication Client can be found here: https://installer.id.ee/media/etoken/
 
 *********************
 ### **For other cases, you might need**
