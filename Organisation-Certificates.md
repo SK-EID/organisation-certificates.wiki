@@ -14,7 +14,7 @@ Here we have listed all needed manuals and software, you need to use certificate
 
 [Setting up a certificate received on a cryptostick 2.0.pdf](https://github.com/SK-EID/organisation-certificates/files/13960866/Setting.up.a.certificate.received.on.a.cryptostick.2.0.pdf)
 
-SK Token - [SK-Token-Lite-1.1.0.0.exe.zip](https://github.com/SK-EID/organisation-certificates/files/13961467/SK-Token-Lite-1.1.0.0.exe.zip)
+SK Token - [SK-Token-Lite-1.3.4.0.zip](https://github.com/user-attachments/files/24613921/SK-Token-Lite-1.3.4.0.zip)
 
 SafeNet Authentication Client - [SafeNetAuthenticationClient-x64-10.8 R6.msi.zip](https://github.com/SK-EID/organisation-certificates/files/13961483/SafeNetAuthenticationClient-x64-10.8.R6.msi.zip)
 
@@ -25,7 +25,7 @@ SafeNet Authentication Client for Mac and Linux can be found here: https://insta
 
 [Importing certificate with SK Token 2.0.pdf](https://github.com/SK-EID/organisation-certificates/files/13960861/Importing.certificate.with.SK.Token.2.0.pdf)
 
-SK Token - [SK-Token-Lite-1.1.0.0.exe.zip](https://github.com/SK-EID/organisation-certificates/files/13961467/SK-Token-Lite-1.1.0.0.exe.zip)
+SK Token - [SK-Token-Lite-1.3.4.0.zip](https://github.com/user-attachments/files/24613921/SK-Token-Lite-1.3.4.0.zip)
 
 SafeNet Authentication Client can be found here: https://installer.id.ee/media/etoken/
 
