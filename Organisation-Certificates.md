@@ -2,7 +2,7 @@ Welcome to the SK ID Solutions Organisation Certificates home!
 
 Here we have listed all needed manuals and software, you need to use certificates.
 
-### **IMPORTANT!**
+************************
 
 **Applications for Certificate issuing to organisations can not be submitted based on RSA 2048-bit keys**
 
