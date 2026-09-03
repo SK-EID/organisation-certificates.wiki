@@ -3,7 +3,6 @@ Welcome to the SK ID Solutions Organisation Certificates home!
 Here we have listed all needed manuals and software, you need to use certificates.
 
 ************************
-
 **Applications for Certificate issuing to organisations can not be submitted based on RSA 2048-bit keys**
 
 Following requirements of Commission Implementing Regulation (EU) 2025/1943 starting from 2026 Certificates shall not be issued for RSA 2048-bit keys. Limitation is enforced through cryptographic lifecycle management that aims gradual improvement of cryptographic protection against potential risks.
@@ -24,7 +23,6 @@ All previously issued Certificates with RSA 2048-bit keys remain valid until end
 [Setting up a certificate received on a cryptostick 2.0.pdf](https://github.com/SK-EID/organisation-certificates/files/13960866/Setting.up.a.certificate.received.on.a.cryptostick.2.0.pdf)
 
 SK Token - [SK-Token-Lite-1.3.3.0.zip](https://github.com/user-attachments/files/24614080/SK-Token-Lite-1.3.3.0.zip)
-
 
 SafeNet Authentication Client - [SafeNetAuthenticationClient-x64-10.8 R6.msi.zip](https://github.com/SK-EID/organisation-certificates/files/13961483/SafeNetAuthenticationClient-x64-10.8.R6.msi.zip)
 
@@ -49,4 +47,3 @@ SafeNet Authentication Client can be found here: https://installer.id.ee/media/e
 ******************
 ### **For signing in Adobe**
 [Signing with Adobe Acrobat.pdf](https://github.com/SK-EID/organisation-certificates/files/14902966/Signing.with.Adobe.Acrobat.pdf)
-
