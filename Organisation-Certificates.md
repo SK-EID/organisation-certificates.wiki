@@ -3,14 +3,6 @@ Welcome to the SK ID Solutions Organisation Certificates home!
 Here we have listed all needed manuals and software, you need to use certificates.
 
 ************************
-**Applications for Certificate issuing to organisations can not be submitted based on RSA 2048-bit keys**
-
-Following requirements of Commission Implementing Regulation (EU) 2025/1943 starting from 2026 Certificates shall not be issued for RSA 2048-bit keys. Limitation is enforced through cryptographic lifecycle management that aims gradual improvement of cryptographic protection against potential risks.
-Thereof SK ID Solutions issues Certificates for keys with lengths of RSA 3072-bit and above, and ECC 256-bit and above. This requirement applies to all Certificate types provided by SK ID Solutions (e-seal, authentication, encryption).
-
-All previously issued Certificates with RSA 2048-bit keys remain valid until end of their validity.
-
-*************************
 ### **For creating an order, you might need**
 
 [Authorization template.docx](https://github.com/SK-EID/organisation-certificates/files/13960907/Authorization.template.docx)
