@@ -20,7 +20,7 @@ All previously issued Certificates with RSA 2048-bit keys remain valid until end
 
 [Setting up a certificate received on a cryptostick 2.0.pdf](https://github.com/SK-EID/organisation-certificates/files/13960866/Setting.up.a.certificate.received.on.a.cryptostick.2.0.pdf)
 
-SK Token - [SK-Token-Lite-1.3.3.0.zip](https://github.com/user-attachments/files/24614080/SK-Token-Lite-1.3.3.0.zip)
+SK Token - SK-Token-Lite-1.3.3.0.zip
 
 SafeNet Authentication Client - [SafeNetAuthenticationClient-x64-10.8 R6.msi.zip](https://github.com/SK-EID/organisation-certificates/files/13961483/SafeNetAuthenticationClient-x64-10.8.R6.msi.zip)
 
